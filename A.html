@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<meta property="og:title" content="Меню ссылок проекта" />
+<meta property="og:description" content="Наши проекты, команда, победы и документы — всё на одной странице." />
+<meta property="og:image" content="https://alex021985.github.io/vk-page/preview.jpg" />
+<meta property="og:url" content="https://alex021985.github.io/vk-page/" />
+<meta property="og:type" content="website" />
+
+
+  <title>Меню ссылок</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0f1720;
+      --green-1: #16a34a;
+      --green-2: #10b981;
+      --radius: 14px;
+    }
+    *{box-sizing: border-box;margin:0;padding:0;}
+    body{
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
+      color: #e6eef3;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      padding:28px 16px;
+      overflow-y:auto;
+      scroll-behavior:smooth;
+    }
+    .container{
+      width:100%;
+      max-width:420px;
+      padding:12px 0;
+    }
+    .btn{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:18px 16px;
+      text-decoration:none;
+      color:white;
+      font-weight:700;
+      font-size:20px; /* Large text */
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, var(--green-1), var(--green-2));
+      box-shadow: 0 6px 20px rgba(16,185,129,0.15);
+      margin:8px auto; /* tight spacing */
+      width: fit-content;
+      min-width: 70%;
+      transition: transform .18s, box-shadow .18s;
+    }
+    .btn:hover{
+      transform: translateY(-3px);
+      box-shadow: 0 10px 28px rgba(16,185,129,0.22);
+    }
+    @media (max-width:420px){
+      .btn{
+        width:100%;
+        font-size:20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="btn" href="#" target="_blank" rel="noopener noreferrer">Команда</a>
+    <a class="btn" href="#" target="_blank" rel="noopener noreferrer">Проекты</a>
+    <a class="btn" href="#" target="_blank" rel="noopener noreferrer">Победы</a>
+    <a class="btn" href="#" target="_blank" rel="noopener noreferrer">СМИ о Нас</a>
+    <a class="btn" href="#" target="_blank" rel="noopener noreferrer">Партнеры</a>
+    <a class="btn" href="#" target="_blank" rel="noopener noreferrer">Документы</a>
+    <a class="btn" href="#" target="_blank" rel="noopener noreferrer">Отзывы</a>
+  </div>
+</body>
+</html>
